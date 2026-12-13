@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import './Portrait.css';
-import portraitImg from '../assets/portrait.png';
+import portraitImg from '../assets/me.jpeg';
 
 /**
  * Professional portrait — real photo, swapped in for the initial placeholder.

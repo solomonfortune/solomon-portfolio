@@ -1,7 +1,7 @@
 export const resumeSummary = `Frontend developer with hands-on production experience shipping to OpenMRS, an open-source medical record platform used in clinics across the developing world. Comfortable across the stack — React/TypeScript on the frontend, Node/Python/Java on the backend — and building toward full-stack ownership of products end to end.`;
 
 export const resumeHighlights = [
-  'Contributor across 8+ repositories in the OpenMRS open-source ecosystem',
+  'Contributor across 15+ repositories in the OpenMRS open-source ecosystem',
   'Shipped a complete 5-step password reset flow from routing to production',
   'Resolved security vulnerabilities, flaky CI tests, and production UI bugs on software actively used in real clinical settings',
   'Reviewed and merged work directly with project maintainers via GitHub PR workflow',

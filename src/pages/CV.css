@@ -109,6 +109,17 @@
   font-size: 0.9rem;
 }
 
+.cv-reference {
+  padding: 16px 20px;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-md);
+  background: var(--card-bg);
+}
+
+.cv-reference + .cv-reference {
+  margin-top: 12px;
+}
+
 @media (max-width: 640px) {
   .cv-project-list,
   .cv-skills-grid {

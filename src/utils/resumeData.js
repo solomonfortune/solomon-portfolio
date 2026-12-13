@@ -52,5 +52,5 @@ export const resumeSkills = [
 export const resumeEducation = {
   degree: 'BSc Computer Science',
   school: 'Mbarara University of Science and Technology',
-  period: '2023 – 2026 · Expected Graduation: October 2026',
+  period: '2023 – 2026 · Graduated October 2026',
 };

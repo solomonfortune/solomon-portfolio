@@ -5,13 +5,13 @@ export const cvContact = {
   phones: ['+256 708 771 661', '+256 784 249 609'],
 };
 
-export const cvProfileText = `Frontend developer and open-source contributor coding since 2023, currently completing a BSc in Computer Science at Mbarara University. The bulk of my hands-on engineering experience comes from sustained contribution to OpenMRS — an open-source electronic medical record platform deployed in clinics across the developing world — where I've shipped features, fixed production bugs, and resolved CI issues across eight repositories in the ecosystem. I'm working toward becoming a full-stack engineer capable of owning a product from interface to infrastructure.`;
+export const cvProfileText = `Frontend developer and open-source contributor coding since 2023, with a BSc in Computer Science from Mbarara University (graduated October 2026). The bulk of my hands-on engineering experience comes from sustained contribution to OpenMRS — an open-source electronic medical record platform deployed in clinics across the developing world — where I've shipped features, fixed production bugs, and resolved CI issues across eight repositories in the ecosystem. I'm working toward becoming a full-stack engineer capable of owning a product from interface to infrastructure.`;
 
 export const cvEducation = [
   {
     period: '2023 – 2026',
     institution: 'Mbarara University of Science and Technology',
-    qualification: 'Bachelor of Computer Science (Expected Graduation: October 2026)',
+    qualification: 'Bachelor of Computer Science (Graduated: October 2026)',
   },
   {
     period: '2020 – 2022',
@@ -137,5 +137,17 @@ export const cvReferences = [
   {
     name: 'Mrs. Susan Nsubuga Musoke',
     title: 'Headteacher, Pillar Junior School',
+  },
+  {
+    name: 'Mr. Kayiwa Daniel',
+    title: 'Senior Backend Developer, OPENMRS Inc.',
+  },
+  {
+    name: 'Mr. Mubiru James',
+    title: 'Manager IT, Uganda Civil Aviation Authority',
+  },
+  {
+    name: 'Mr. Owen Muhangi',
+    title: 'IT Department, MUST',
   },
 ];

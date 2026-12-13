@@ -10,7 +10,7 @@ export const profile = {
   mediumHandle: '@solomonbuwule',
 };
 
-export const bio = `I'm a frontend developer and open-source contributor based in Kampala, coding since 2023 and currently pursuing a BSc in Computer Science at Mbarara University. Most of my work happens inside the OpenMRS ecosystem, an open-source medical record platform used across the developing world, where I build interfaces and fix bugs that ship to real clinics. I care about software that solves real problems, and I'm working toward becoming a full-stack engineer who can take a product from idea to production.`;
+export const bio = `I am a frontend developer and open-source contributor based in Kampala, coding since 2023 and now a graduate of Mbarara University with a BSc in Computer Science. Most of my work happens inside the OpenMRS ecosystem, an open-source medical record platform used across the developing world, where I build interfaces and fix bugs that ship to real clinics. I care about software that solves real problems, and I am working toward becoming a full-stack engineer who can take a product from idea to production.`;
 
 export const stats = [
   { label: 'Coding since', value: '2023' },
